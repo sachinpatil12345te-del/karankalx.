@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" fill="none">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#22190d"/><stop offset="1" stop-color="#090909"/></linearGradient><linearGradient id="gold"><stop stop-color="#76521d"/><stop offset=".5" stop-color="#e0b65f"/><stop offset="1" stop-color="#78511c"/></linearGradient></defs>
+  <rect width="960" height="560" fill="url(#bg)"/><circle cx="698" cy="271" r="220" stroke="#ad813e" stroke-opacity=".16"/><circle cx="698" cy="271" r="168" stroke="#ad813e" stroke-opacity=".22"/>
+  <rect x="107" y="95" width="428" height="360" rx="8" fill="#14120f" stroke="#ad8547" stroke-opacity=".55"/>
+  <path d="M142 136h196" stroke="#9e7a43" stroke-opacity=".65"/><circle cx="154" cy="136" r="3" fill="#d6a84f"/><circle cx="169" cy="136" r="3" fill="#756042"/><circle cx="184" cy="136" r="3" fill="#756042"/>
+  <rect x="142" y="165" width="154" height="202" rx="3" fill="#201b13" stroke="#8c6b36"/><circle cx="219" cy="231" r="36" stroke="url(#gold)" stroke-width="2"/><path d="M195 282c8-20 41-20 49 0" stroke="#cfaa63" stroke-width="2"/><path d="M170 333h97" stroke="#a27e43" stroke-opacity=".6"/>
+  <path d="M324 179h174M324 195h132M324 239h150M324 255h133M324 299h166M324 315h142M324 359h162M324 375h106" stroke="#86683c" stroke-opacity=".62" stroke-width="4"/>
+  <path d="M574 280h87" stroke="#c49a51" stroke-opacity=".7" stroke-width="1.5"/><circle cx="698" cy="271" r="105" fill="#d2a24d" fill-opacity=".08" stroke="url(#gold)" stroke-width="2"/><circle cx="698" cy="271" r="68" stroke="#d6a84f" stroke-opacity=".4"/><path d="M698 166v210M593 271h210" stroke="#d6a84f" stroke-opacity=".18"/>
+  <circle cx="698" cy="271" r="11" fill="#e1b458"/><path d="m683 271 11 11 21-24" stroke="#1b160d" stroke-width="3"/><text x="629" y="414" fill="#c6a363" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">VERIFY / TRUST</text>
+</svg>

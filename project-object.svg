@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" fill="none">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#161912"/><stop offset="1" stop-color="#090909"/></linearGradient><linearGradient id="gold"><stop stop-color="#80602a"/><stop offset=".5" stop-color="#d8b15f"/><stop offset="1" stop-color="#84602a"/></linearGradient></defs>
+  <rect width="960" height="560" fill="url(#bg)"/><path d="M84 280h792M480 65v430" stroke="#9a7a43" stroke-opacity=".13"/><circle cx="480" cy="279" r="199" stroke="#b48b45" stroke-opacity=".23"/><circle cx="480" cy="279" r="153" stroke="#b48b45" stroke-opacity=".18"/>
+  <rect x="307" y="172" width="276" height="207" rx="8" fill="#182018" stroke="#b28b47" stroke-width="2"/><rect x="330" y="197" width="230" height="155" rx="4" fill="#101712" stroke="#536544"/>
+  <rect x="365" y="227" width="161" height="94" rx="5" fill="#293426" stroke="#b2904e"/><path d="M365 274h-32v-26h-25M526 274h33v26h25M396 227v-24h-27v-19M495 321v22h26v18" stroke="#c8a05a" stroke-width="3"/>
+  <circle cx="446" cy="274" r="31" fill="#d4aa59" fill-opacity=".13" stroke="url(#gold)" stroke-width="2"/><circle cx="446" cy="274" r="11" fill="#d4aa59" fill-opacity=".6"/><path d="M446 222v-30M446 326v-27M394 274h-30M498 274h-30" stroke="#c29a50" stroke-opacity=".7"/>
+  <circle cx="672" cy="206" r="7" fill="#ddbb6d"/><circle cx="712" cy="286" r="4" fill="#ddbb6d"/><circle cx="253" cy="337" r="5" fill="#ddbb6d"/><circle cx="283" cy="167" r="3" fill="#ddbb6d"/>
+  <text x="355" y="417" fill="#bba06a" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">ARDUINO UNO / OBJECT SENSING</text>
+</svg>
